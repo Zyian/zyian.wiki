@@ -5,7 +5,7 @@ This document serves as a sort of guide but also notes for getting a complicated
 * Install Skyrim SE from Steam on Linux the traditional way
 * Use rocketbacon install script to install MO2 and configure Steam
 
-### Enable font smoothing:
+### Enable font smoothing
 1. Open `protontricks`
 1. Select your prefix
 1. Select "Change a setting"
